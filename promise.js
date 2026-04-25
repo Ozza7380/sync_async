@@ -1,3 +1,4 @@
+//async
 function ambilData() {
     return new Promise((resolve) => {
         setTimeout(() => {
